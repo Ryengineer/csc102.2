@@ -1,0 +1,72 @@
+<!--Ryan Bouchard; Assignment 6.1; Incorporate Sound
+    -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Metadata lives here and BROWSER tab title at top of page link-->
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width=device-width", initial-scale="1.0">
+    <title> Space Station Sound Experience</title>
+
+
+    <!-- Link to a custom Google Font -->
+     <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS Style to enhance the look and feel-->
+     <style>
+        /* Apply a futuristic font and center text */
+        body{
+            font-family: 'Orbitron', 'sans-serif';
+            background-color: #000022; /* Deep Space background color */
+            color: #ffffff; /* white text form contrast */
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Styling the image with spacing and round corner */
+        img{
+            width: 300px;
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+
+        /* Styling the play button */
+        button{
+        font-size: 16px;
+        padding: 10px 20px;
+        margin-top: 20px;
+        background-color: #1e90ff;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        }
+
+        /* Adding the hover effect to the button */
+        button:hover {
+            background-color: #4682b4;
+        }
+     </style>
+</head>
+<body>
+    <!-- Main header of the webpage-->
+     <h1> Experience the Sounds of the Space Station</h1>
+
+     <!-- Add a themed image: space station theme -->
+      <img src="space-station.jpg" alt="Space Station Image">
+
+     <!-- Add a button that triggers the sound when clicked -->
+      <button onclick="playSound()">Play Background Sound </button> 
+      
+     <!-- HTML audio element referencing the location of MP3 file-->
+      <audio id="spaceAudio">
+          <source src ="Shuttlesound.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+      </audio>
+
+      <!-- Link to external JavaScript file-->
+       <script src = "station.js"></script>
+
+     
+</body>
+</html>
